@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "combatassist",
+  "version": "${version}",
+  "name": "Combat Assist",
+  "description": "Auto attack, axe swap, shield break, spear swap, mace smash, auto tool. HUD on RightShift+T.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.combatassist.CombatAssistClient"] },
+  "accessWidener": "combatassist.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}
